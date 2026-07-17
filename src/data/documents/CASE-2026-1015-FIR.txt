@@ -1,0 +1,34 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+FIRST INFORMATION REPORT (FIR)
+(Under Section 154 of the Code of Criminal Procedure, 1973)
+
+1. District: Kolkata                 State: West Bengal
+2. Station: Kolkata Town Police Station
+3. FIR Number: FIR-CASE-2026-1015-001             Date of Report: 2023-12-01
+4. Acts & Sections:
+   Section 420 (Cheating)
+   Section 468 (Forgery for Cheating)
+   Section 122 (GST Act Violations, Fraudulent ITC)
+
+5. Complainant / Informant:
+   Official Representative of West Bengal State / Complaining Entity
+
+6. Accused Person(s):
+   Subhash Sen (Role/Status during FIR: appealing)
+
+7. Brief Facts Narrated:
+   On or around 2023-12-01, a formal complaint was registered regarding an incident of "Tax Fraud & Shell Corporate Schemes".
+   The informant reports that the accused acted in deep violation of the public code, causing significant damage and threat.
+   Initial investigation reveals the involvement of Subhash Sen.
+
+8. Details of Occurrence:
+   Investigation summary: Subhash Sen, a Chartered Accountant, allegedly operated 42 paper shell corporations used to generate bogus Input Tax Credit (ITC) worth INR 18.5 Crores under the GST Act. These companies existed solely on paper with fake addresses in Kolkata, and the transactions were simulated between them to inflate turnover and claim tax refunds.
+
+9. Action Taken:
+   FIR registered, investigation handed over to Senior Inspector of Crime Branch. Accused summoned / arrested as per procedure.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

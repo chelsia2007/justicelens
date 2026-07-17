@@ -1,0 +1,31 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+POLICE INVESTIGATION AND FORENSIC AUDIT REPORT
+(For Submission to Hon'ble Magistrate)
+
+Case Reference: State of Bihar v. Pappu Mahto (CASE-2026-1016)
+Investigating Officer: Senior Detective Inspector, Special Crimes Unit
+
+1. Introduction & Context:
+   This report summarizes the comprehensive investigation findings concerning the accused Pappu Mahto charged under Section 364A (Kidnapping for Ransom, IPC), Section 25 (Arms Act).
+
+2. Summary of Findings:
+   Pappu Mahto, a member of an organized crime syndicate, kidnapped a 12-year-old schoolboy from Patna and held him in a remote agricultural pump room, demanding a ransom of INR 50 Lakhs. The police tracked a ransom call to a telecom tower near Bihta and conducted a midnight rescue raid. Accused was caught at the spot guarding the gagged child with an unlicensed country pistol.
+
+3. Physical and Digital Evidence Seized:
+      [Evidence #1] Child victim's magistrate-recorded statement (Section 164 CrPC)
+   [Evidence #2] Recorded ransom calls with voice print matching spectrum
+   [Evidence #3] Unlicensed country pistol and bullets recovered at rescue site
+   [Evidence #4] Call metadata mapping accused's handset to ransom calls
+
+4. Statement of Witnesses Examined:
+   - Witness #1: Principal Complainant / Auditor (affirms occurrence of crime).
+   - Witness #2: First Responding Officer / Technical Specialist (validates evidence log).
+
+5. Charge Sheet Recommendation:
+   Based on the corroborated evidence, the investigating agency recommends that charges be formally pressed against Pappu Mahto for the respective offenses.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

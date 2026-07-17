@@ -1,0 +1,33 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+FIRST INFORMATION REPORT (FIR)
+(Under Section 154 of the Code of Criminal Procedure, 1973)
+
+1. District: Chennai                 State: Tamil Nadu
+2. Station: Chennai Town Police Station
+3. FIR Number: FIR-CASE-2026-1004-001             Date of Report: 2025-06-08
+4. Acts & Sections:
+   Section 304A (Causing Death by Negligence)
+   Section 338 (Causing Grievous Hurt by Act Endangering Life)
+
+5. Complainant / Informant:
+   Official Representative of Tamil Nadu State / Complaining Entity
+
+6. Accused Person(s):
+   Dr. Arvind Swamy (Role/Status during FIR: under trial)
+
+7. Brief Facts Narrated:
+   On or around 2025-06-08, a formal complaint was registered regarding an incident of "Medical Negligence & Culpable Homicide".
+   The informant reports that the accused acted in deep violation of the public code, causing significant damage and threat.
+   Initial investigation reveals the involvement of Dr. Arvind Swamy.
+
+8. Details of Occurrence:
+   Investigation summary: Dr. Arvind Swamy, a chief surgeon at Lifeline Multispeciality Hospital, Chennai, is accused of performing a routine gallbladder surgery under the influence of alcohol, which led to the accidental puncturing of the abdominal aorta of a 28-year-old patient, causing fatal internal hemorrhaging. The patient expired on the operating table. The post-operation breathalyzer test and blood test of the surgeon indicated a blood alcohol concentration of 0.12% BAC.
+
+9. Action Taken:
+   FIR registered, investigation handed over to Senior Inspector of Crime Branch. Accused summoned / arrested as per procedure.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

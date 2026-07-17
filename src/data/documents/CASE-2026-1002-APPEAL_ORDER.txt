@@ -1,0 +1,26 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+COURT HEARING RECORD & PROCEDURAL DIRECTIONS
+IN THE COURT OF MAGISTRATE, BENGALURU URBAN, KARNATAKA
+
+Case Registry No: CR-CASE-2026-1002-A
+State v. Vikram Dev & Akash Shetty
+
+PRESIDING OFFICERS: District Judicial Registrar
+
+DIRECTIONS ISSUED:
+- The court records the procedural status of the trial.
+- Total hearings conducted: 4.
+- Summary of last hearing orders:
+  Order dated 2024-12-05: Bail denied in view of weapon recovery.
+  Judgment dated 2026-02-15: Accused convicted under Sec 392 and 397 and sentenced to 7 years rigorous imprisonment.
+
+DIRECTIONS AND NEXT SCHEDULE:
+- All digital records are admitted as authenticated forensic evidence.
+- Both sides are directed to file their list of final witnesses.
+- Next Hearing scheduled for: 2026-09-05.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

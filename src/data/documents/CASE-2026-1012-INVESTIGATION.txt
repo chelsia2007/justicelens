@@ -1,0 +1,30 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+POLICE INVESTIGATION AND FORENSIC AUDIT REPORT
+(For Submission to Hon'ble Magistrate)
+
+Case Reference: State of Maharashtra v. Anjali Deshmukh (CASE-2026-1012)
+Investigating Officer: Senior Detective Inspector, Special Crimes Unit
+
+1. Introduction & Context:
+   This report summarizes the comprehensive investigation findings concerning the accused Anjali Deshmukh charged under Section 66 (Computer Offences, IT Act), Section 43 (Damage to computer system, IT Act), Section 408 (Criminal Breach of Trust by Clerk, IPC).
+
+2. Summary of Findings:
+   Anjali Deshmukh, an ex-software engineer at 'Innovate Automotive Pune', was accused of stealing proprietary source code for electric vehicle battery management algorithms and transferring it to a competitor. The company alleged that she copied files to a personal flash drive on her final day. The defense demonstrated that the USB file transfer log was an automated antivirus file sync artifact rather than an active user transfer.
+
+3. Physical and Digital Evidence Seized:
+      [Evidence #1] System event logs from corporate workstation
+   [Evidence #2] Antivirus scan reports showing path matches
+   [Evidence #3] Seized personal USB drive (found empty of source code)
+
+4. Statement of Witnesses Examined:
+   - Witness #1: Principal Complainant / Auditor (affirms occurrence of crime).
+   - Witness #2: First Responding Officer / Technical Specialist (validates evidence log).
+
+5. Charge Sheet Recommendation:
+   Based on the corroborated evidence, the investigating agency recommends that charges be formally pressed against Anjali Deshmukh for the respective offenses.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

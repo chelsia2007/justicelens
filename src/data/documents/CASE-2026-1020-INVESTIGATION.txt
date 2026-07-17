@@ -1,0 +1,31 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+POLICE INVESTIGATION AND FORENSIC AUDIT REPORT
+(For Submission to Hon'ble Magistrate)
+
+Case Reference: State of Gujarat v. Rohit Solanki (CASE-2026-1020)
+Investigating Officer: Senior Detective Inspector, Special Crimes Unit
+
+1. Introduction & Context:
+   This report summarizes the comprehensive investigation findings concerning the accused Rohit Solanki charged under Section 395 (Dacoity, IPC), Section 397 (Dacoity with Attempt to Cause Death/Grievous Hurt).
+
+2. Summary of Findings:
+   Rohit Solanki and his gang forced a courier truck carrying electronic microprocessors valued at INR 2.5 Crores off the highway near Ahmedabad. They brandished knives, tied up the driver, and hijacked the cargo truck. Police tracked the truck GPS and cornered them in a warehouse in Mehsana within 12 hours, recovering the entire stolen stock of chips.
+
+3. Physical and Digital Evidence Seized:
+      [Evidence #1] Truck GPS tracking data logs
+   [Evidence #2] Microprocessor cargo bar-codes matching heist list
+   [Evidence #3] Driver's identification parade statement
+   [Evidence #4] Recovered highway toll footage of the escape caravan
+
+4. Statement of Witnesses Examined:
+   - Witness #1: Principal Complainant / Auditor (affirms occurrence of crime).
+   - Witness #2: First Responding Officer / Technical Specialist (validates evidence log).
+
+5. Charge Sheet Recommendation:
+   Based on the corroborated evidence, the investigating agency recommends that charges be formally pressed against Rohit Solanki for the respective offenses.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

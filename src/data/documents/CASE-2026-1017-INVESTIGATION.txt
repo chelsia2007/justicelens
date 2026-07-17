@@ -1,0 +1,31 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+POLICE INVESTIGATION AND FORENSIC AUDIT REPORT
+(For Submission to Hon'ble Magistrate)
+
+Case Reference: State of Madhya Pradesh v. Vijay Chawla (CASE-2026-1017)
+Investigating Officer: Senior Detective Inspector, Special Crimes Unit
+
+1. Introduction & Context:
+   This report summarizes the comprehensive investigation findings concerning the accused Vijay Chawla charged under Section 420 (Cheating), Section 468 (Forgery for Cheating), Section 471 (Using Forged Documents).
+
+2. Summary of Findings:
+   Vijay Chawla, the director of 'Royal Builders Bhopal', is accused of selling the same 12 residential flats to 36 different buyers, pocketing booking advances totaling INR 6.8 Crores. The fraud was uncovered when multiple buyers arrived with possession notices for the same units simultaneously. The state RERA authority confirmed that the project registry was forged.
+
+3. Physical and Digital Evidence Seized:
+      [Evidence #1] Triple allocation booking certificates signed by Chawla
+   [Evidence #2] Forged RERA project registration certificate
+   [Evidence #3] Bank statements showing direct personal cash transfers
+   [Evidence #4] FSL confirmation of signatures
+
+4. Statement of Witnesses Examined:
+   - Witness #1: Principal Complainant / Auditor (affirms occurrence of crime).
+   - Witness #2: First Responding Officer / Technical Specialist (validates evidence log).
+
+5. Charge Sheet Recommendation:
+   Based on the corroborated evidence, the investigating agency recommends that charges be formally pressed against Vijay Chawla for the respective offenses.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

@@ -1,0 +1,36 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF MALDA, WEST BENGAL
+
+Case ID: CASE-2026-1005
+Title: State of West Bengal v. Amit Roy
+Date of Judgment: 2025-04-12
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Amit Roy under Section 489B (Using as Genuine, Forged or Counterfeit Currency-notes), Section 489C (Possession of Forged or Counterfeit Currency-notes), Section 120B (Criminal Conspiracy).
+   Briefly, the case involves: Amit Roy was intercepted near the Indo-Bangladesh border in Malda by the Border Security Force (BSF) with a duffel bag containing High Quality Fake Indian Currency Notes (FICN) of face value INR 45 Lakhs (in denomination of Rs. 500 notes). Forensic analysis by the India Security Press, Nashik, confirmed that the notes featured sophisticated counterfeit security threads and paper texture of foreign origin.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * Nashik Security Press Technical Audit Report
+     * BSF seizure memo signed by independent local witnesses
+     * Accused's travel trail records and call detail logs linking him to cross-border suppliers
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Convicted
+   - Sentence: Life Imprisonment with a fine of INR 1,00,000.
+   - Reasoning details: Possession of commercial scale counterfeit currency with the deliberate intent of distribution constitutes an economic assault on the nation. The prosecution proved the border interception and scientific counterfeit properties beyond any doubt.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

@@ -1,0 +1,37 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF JAIPUR, RAJASTHAN
+
+Case ID: CASE-2026-1011
+Title: State of Rajasthan v. Manish Gehlot
+Date of Judgment: 2025-07-15
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Manish Gehlot under Section 379 (Theft, IPC), Section 25 (Export of Antiquities in contravention of Act, Antiquities Act 1972).
+   Briefly, the case involves: The accused Manish Gehlot, an art dealer, was caught attempting to ship a 10th-century sandstone sculpture of 'Goddess Saraswati' stolen from a ruined temple in Barmer. The sculpture, valued at INR 4.5 Crores in international auction houses, was falsely billed as 'modern garden pottery' in custom declaration sheets at the ICD, Jaipur. ASI experts confirmed its ancient antiquity.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * Archaeological Survey of India (ASI) Antiquity Certification
+     * ICD Jaipur shipping container bill of entry
+     * Seized ledger of historical temple thefts
+     * Barmer temple theft FIR matching sculpture description
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Convicted
+   - Sentence: 5 Years Rigorous Imprisonment and Fine of INR 2,00,000.
+   - Reasoning details: The illicit trafficking of national heritage sculptures is a grave statutory violation. The prosecution conclusively proved that the artifact matched temple theft reports and was fraudulently declared as modern pottery.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

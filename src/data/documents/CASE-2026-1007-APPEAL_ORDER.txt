@@ -1,0 +1,26 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+COURT HEARING RECORD & PROCEDURAL DIRECTIONS
+IN THE COURT OF MAGISTRATE, ERNAKULAM, KERALA
+
+Case Registry No: CR-CASE-2026-1007-A
+State v. Sreejith K.
+
+PRESIDING OFFICERS: District Judicial Registrar
+
+DIRECTIONS ISSUED:
+- The court records the procedural status of the trial.
+- Total hearings conducted: 4.
+- Summary of last hearing orders:
+  Order dated 2024-06-05: Bail application denied by Sessions Court.
+  Judgment dated 2025-10-10: Accused Sreejith K. convicted under Sec 498A & 325, sentenced to 3 years Simple Imprisonment.
+
+DIRECTIONS AND NEXT SCHEDULE:
+- All digital records are admitted as authenticated forensic evidence.
+- Both sides are directed to file their list of final witnesses.
+- Next Hearing scheduled for: 2026-09-20.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

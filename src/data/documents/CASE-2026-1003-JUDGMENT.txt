@@ -1,0 +1,36 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF NEW DELHI, DELHI
+
+Case ID: CASE-2026-1003
+Title: State (NCT of Delhi) v. Priya Sharma
+Date of Judgment: 2026-01-15
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Priya Sharma under Section 66 (Computer-related Offences, Information Technology Act), Section 66D (Cheating by Personation using Computer), Section 384 (Extortion, IPC).
+   Briefly, the case involves: Priya Sharma, a freelance cybersecurity consultant, was accused of hacking into the databases of Apex Medical Labs and holding patient diagnostics records for a ransom of 5 Bitcoins. The prosecution claimed that the ransomware ransom note originated from an IP address mapped to her residential broadband router in Vasant Kunj. However, the cyber cell failed to isolate malware signatures on her seized hardware.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * Ransomware network traffic logs
+     * Router IP allocation logs from Airtel
+     * Seized hard disk (containing cybersecurity research tools)
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Acquitted
+   - Sentence: None. All records ordered to be expunged.
+   - Reasoning details: The Special Cyber Court held that IP mapping is insufficient for a criminal conviction when the router is demonstrated to be highly vulnerable to remote hacking. The lack of any ransomware payloads, logs, or digital wallet links on her physical devices created substantial doubt, entitling her to a full acquittal.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

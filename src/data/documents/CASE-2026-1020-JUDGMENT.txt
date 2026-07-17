@@ -1,0 +1,37 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF AHMEDABAD, GUJARAT
+
+Case ID: CASE-2026-1020
+Title: State of Gujarat v. Rohit Solanki
+Date of Judgment: 2025-06-20
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Rohit Solanki under Section 395 (Dacoity, IPC), Section 397 (Dacoity with Attempt to Cause Death/Grievous Hurt).
+   Briefly, the case involves: Rohit Solanki and his gang forced a courier truck carrying electronic microprocessors valued at INR 2.5 Crores off the highway near Ahmedabad. They brandished knives, tied up the driver, and hijacked the cargo truck. Police tracked the truck GPS and cornered them in a warehouse in Mehsana within 12 hours, recovering the entire stolen stock of chips.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * Truck GPS tracking data logs
+     * Microprocessor cargo bar-codes matching heist list
+     * Driver's identification parade statement
+     * Recovered highway toll footage of the escape caravan
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Convicted
+   - Sentence: 10 Years Rigorous Imprisonment and Fine of INR 50,000.
+   - Reasoning details: Highway hijacking with deadly weapons is a severe breach of public safety. Catching the dacoits with the exact cargo within 12 hours via GPS tracking, backed by victim eyewitness statements, establishes guilt with absolute certainty.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

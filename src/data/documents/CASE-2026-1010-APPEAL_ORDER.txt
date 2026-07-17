@@ -1,0 +1,26 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+COURT HEARING RECORD & PROCEDURAL DIRECTIONS
+IN THE COURT OF MAGISTRATE, GAUTAM BUDDHA NAGAR, UTTAR PRADESH
+
+Case Registry No: CR-CASE-2026-1010-A
+State v. Ramesh Yadav & Suresh Yadav & Dinesh Yadav
+
+PRESIDING OFFICERS: District Judicial Registrar
+
+DIRECTIONS ISSUED:
+- The court records the procedural status of the trial.
+- Total hearings conducted: 4.
+- Summary of last hearing orders:
+  Order dated 2024-04-15: Bail denied to prime accused; interim protection to Dinesh Yadav.
+  Judgment dated 2025-08-14: Ramesh and Suresh convicted; Dinesh Yadav fully acquitted.
+
+DIRECTIONS AND NEXT SCHEDULE:
+- All digital records are admitted as authenticated forensic evidence.
+- Both sides are directed to file their list of final witnesses.
+- Next Hearing scheduled for: Next Registry Cycle.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

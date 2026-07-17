@@ -1,0 +1,36 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF GURUGRAM, HARYANA
+
+Case ID: CASE-2026-1014
+Title: State of Haryana v. Jaipal Singh
+Date of Judgment: 2025-12-15
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Jaipal Singh under Section 25(1B)(a) (Possession of unlicensed arms, Arms Act), Section 25(6) (Import/Export/Transport of prohibited arms, Arms Act).
+   Briefly, the case involves: The accused Jaipal Singh was stopped by Gurugram Crime Branch during a vehicular sweep on the Kundli-Manesar-Palwal expressway. A secret hollow compartment behind the dashboard of his sedan was found to hold 15 semi-automatic 9mm pistols of illegal manufacture and 200 rounds of live ammunition. The accused failed to show any valid firearms license or transport permits.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * Physical weapons recovery memo signed by independent checkpost officials
+     * Ballistic expert report verifying pistols are lethal and functional
+     * Automobile modification workshop witness testimony
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Convicted
+   - Sentence: 5 Years Rigorous Imprisonment and Fine of INR 25,000.
+   - Reasoning details: Possession of a bulk cache of unlicensed, lethal semi-automatic firearms on a public transit corridor is a clear danger. The expert verification of lethality and vehicle modification logs proved guilt conclusively.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

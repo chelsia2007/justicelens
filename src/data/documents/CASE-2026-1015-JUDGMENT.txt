@@ -1,0 +1,36 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF KOLKATA, WEST BENGAL
+
+Case ID: CASE-2026-1015
+Title: State of West Bengal v. Subhash Sen
+Date of Judgment: 2025-06-10
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Subhash Sen under Section 420 (Cheating), Section 468 (Forgery for Cheating), Section 122 (GST Act Violations, Fraudulent ITC).
+   Briefly, the case involves: Subhash Sen, a Chartered Accountant, allegedly operated 42 paper shell corporations used to generate bogus Input Tax Credit (ITC) worth INR 18.5 Crores under the GST Act. These companies existed solely on paper with fake addresses in Kolkata, and the transactions were simulated between them to inflate turnover and claim tax refunds.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * GST portal logs of linked shell IP addresses
+     * Fictitious warehouse leasing agreements signed with deceased persons
+     * Audit statements of zero physical cargo movement in mapped tollways
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Convicted
+   - Sentence: 4 Years Rigorous Imprisonment and a fine of INR 5,00,000.
+   - Reasoning details: Generating fake invoices and claiming bogus tax refunds without any physical movement of goods is a fraud against the public treasury. The circular financial flows and fake warehousing leases proved guilt beyond doubt.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

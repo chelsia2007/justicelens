@@ -1,0 +1,33 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+FIRST INFORMATION REPORT (FIR)
+(Under Section 154 of the Code of Criminal Procedure, 1973)
+
+1. District: Mumbai South                 State: Maharashtra
+2. Station: Mumbai South Town Police Station
+3. FIR Number: FIR-CASE-2026-1019-001             Date of Report: 2024-07-09
+4. Acts & Sections:
+   Section 409 (Criminal Breach of Trust, IPC)
+   Section 12A (SEBI Act, Insider Trading Violations)
+
+5. Complainant / Informant:
+   Official Representative of Maharashtra State / Complaining Entity
+
+6. Accused Person(s):
+   Sunita Patil (Role/Status during FIR: acquitted)
+
+7. Brief Facts Narrated:
+   On or around 2024-07-09, a formal complaint was registered regarding an incident of "Insider Trading & Corporate Secrets".
+   The informant reports that the accused acted in deep violation of the public code, causing significant damage and threat.
+   Initial investigation reveals the involvement of Sunita Patil.
+
+8. Details of Occurrence:
+   Investigation summary: Sunita Patil, a corporate communications manager at 'Aura Pharma Ltd.', was accused of leaking confidential Phase-III clinical trial results of a blockbuster drug to her brother-in-law before public release, enabling him to gain INR 1.5 Crores by trading Aura Pharma stock. The defense demonstrated that the brother-in-law's trades were pre-planned under a verified SEBI trade plan submitted six months prior.
+
+9. Action Taken:
+   FIR registered, investigation handed over to Senior Inspector of Crime Branch. Accused summoned / arrested as per procedure.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

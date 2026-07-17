@@ -1,0 +1,33 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+FIRST INFORMATION REPORT (FIR)
+(Under Section 154 of the Code of Criminal Procedure, 1973)
+
+1. District: Ahmedabad                 State: Gujarat
+2. Station: Ahmedabad Town Police Station
+3. FIR Number: FIR-CASE-2026-1020-001             Date of Report: 2024-01-22
+4. Acts & Sections:
+   Section 395 (Dacoity, IPC)
+   Section 397 (Dacoity with Attempt to Cause Death/Grievous Hurt)
+
+5. Complainant / Informant:
+   Official Representative of Gujarat State / Complaining Entity
+
+6. Accused Person(s):
+   Rohit Solanki (Role/Status during FIR: convicted)
+
+7. Brief Facts Narrated:
+   On or around 2024-01-22, a formal complaint was registered regarding an incident of "Highway Hijacking & Dacoity".
+   The informant reports that the accused acted in deep violation of the public code, causing significant damage and threat.
+   Initial investigation reveals the involvement of Rohit Solanki.
+
+8. Details of Occurrence:
+   Investigation summary: Rohit Solanki and his gang forced a courier truck carrying electronic microprocessors valued at INR 2.5 Crores off the highway near Ahmedabad. They brandished knives, tied up the driver, and hijacked the cargo truck. Police tracked the truck GPS and cornered them in a warehouse in Mehsana within 12 hours, recovering the entire stolen stock of chips.
+
+9. Action Taken:
+   FIR registered, investigation handed over to Senior Inspector of Crime Branch. Accused summoned / arrested as per procedure.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

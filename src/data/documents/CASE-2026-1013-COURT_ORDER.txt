@@ -1,0 +1,26 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+COURT HEARING RECORD & PROCEDURAL DIRECTIONS
+IN THE COURT OF MAGISTRATE, BENGALURU URBAN, KARNATAKA
+
+Case Registry No: CR-CASE-2026-1013-A
+State v. Rahul Nair
+
+PRESIDING OFFICERS: District Judicial Registrar
+
+DIRECTIONS ISSUED:
+- The court records the procedural status of the trial.
+- Total hearings conducted: 3.
+- Summary of last hearing orders:
+  Order dated 2025-09-02: Bail denied; platform servers sealed.
+  Order dated 2025-11-20: Attachment of Nair's luxury villas in Coorg authorized under KPID Act.
+
+DIRECTIONS AND NEXT SCHEDULE:
+- All digital records are admitted as authenticated forensic evidence.
+- Both sides are directed to file their list of final witnesses.
+- Next Hearing scheduled for: 2026-08-12.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

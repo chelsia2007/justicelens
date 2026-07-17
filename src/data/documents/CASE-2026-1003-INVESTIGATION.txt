@@ -1,0 +1,30 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+POLICE INVESTIGATION AND FORENSIC AUDIT REPORT
+(For Submission to Hon'ble Magistrate)
+
+Case Reference: State (NCT of Delhi) v. Priya Sharma (CASE-2026-1003)
+Investigating Officer: Senior Detective Inspector, Special Crimes Unit
+
+1. Introduction & Context:
+   This report summarizes the comprehensive investigation findings concerning the accused Priya Sharma charged under Section 66 (Computer-related Offences, Information Technology Act), Section 66D (Cheating by Personation using Computer), Section 384 (Extortion, IPC).
+
+2. Summary of Findings:
+   Priya Sharma, a freelance cybersecurity consultant, was accused of hacking into the databases of Apex Medical Labs and holding patient diagnostics records for a ransom of 5 Bitcoins. The prosecution claimed that the ransomware ransom note originated from an IP address mapped to her residential broadband router in Vasant Kunj. However, the cyber cell failed to isolate malware signatures on her seized hardware.
+
+3. Physical and Digital Evidence Seized:
+      [Evidence #1] Ransomware network traffic logs
+   [Evidence #2] Router IP allocation logs from Airtel
+   [Evidence #3] Seized hard disk (containing cybersecurity research tools)
+
+4. Statement of Witnesses Examined:
+   - Witness #1: Principal Complainant / Auditor (affirms occurrence of crime).
+   - Witness #2: First Responding Officer / Technical Specialist (validates evidence log).
+
+5. Charge Sheet Recommendation:
+   Based on the corroborated evidence, the investigating agency recommends that charges be formally pressed against Priya Sharma for the respective offenses.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

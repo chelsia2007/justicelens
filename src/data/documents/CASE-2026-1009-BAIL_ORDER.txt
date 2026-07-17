@@ -1,0 +1,34 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+COURT ORDER ON BAIL APPLICATION
+IN THE COURT OF SESSIONS, AMRITSAR, PUNJAB
+
+Bail Petition Number: BP-CASE-2026-1009-99
+In the matter of:
+Gurpreet Singh ... Petitioner/Accused
+Versus
+State of Punjab ... Respondent
+
+PRESIDING JUDGE: Hon'ble Justice S. K. Sen
+
+ORDER SUMMARY:
+Application Status: Denied
+Date of Decision: 2025-08-30
+
+REASONING & ARGUMENTS RECORDED:
+1. Arguments of the Petitioner (Defense):
+   The learned counsel for the petitioner argues that the accused has fully cooperated with the investigation, has deep roots in the community, and has zero prior criminal antecedents. There is no possibility of absconding or tampering.
+
+2. Arguments of the Respondent (Prosecutor):
+   The Special Public Prosecutor strongly objects to the grant of bail. The prosecutor highlights that:
+   - Reasoning: Under Section 37 of the NDPS Act, bail is denied for commercial quantities unless there are reasonable grounds to believe the accused is not guilty, which is not applicable given the recovery in his immediate possession.
+
+3. Ruling of the Court:
+   Having heard both sides and perused the case diary, the court rules that:
+   - Bail is hereby [DENIED].
+   - Conditions: Accused to remain in judicial custody.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

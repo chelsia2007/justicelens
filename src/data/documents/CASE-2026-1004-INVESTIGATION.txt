@@ -1,0 +1,31 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+POLICE INVESTIGATION AND FORENSIC AUDIT REPORT
+(For Submission to Hon'ble Magistrate)
+
+Case Reference: State of Tamil Nadu v. Dr. Arvind Swamy (CASE-2026-1004)
+Investigating Officer: Senior Detective Inspector, Special Crimes Unit
+
+1. Introduction & Context:
+   This report summarizes the comprehensive investigation findings concerning the accused Dr. Arvind Swamy charged under Section 304A (Causing Death by Negligence), Section 338 (Causing Grievous Hurt by Act Endangering Life).
+
+2. Summary of Findings:
+   Dr. Arvind Swamy, a chief surgeon at Lifeline Multispeciality Hospital, Chennai, is accused of performing a routine gallbladder surgery under the influence of alcohol, which led to the accidental puncturing of the abdominal aorta of a 28-year-old patient, causing fatal internal hemorrhaging. The patient expired on the operating table. The post-operation breathalyzer test and blood test of the surgeon indicated a blood alcohol concentration of 0.12% BAC.
+
+3. Physical and Digital Evidence Seized:
+      [Evidence #1] Blood toxicology report of the accused taken 1 hour post-operation
+   [Evidence #2] Operation theater surgical logs and CCTV corridors footage
+   [Evidence #3] Medical Council expert panel evaluation report
+   [Evidence #4] Autopsy report confirming death due to ruptured abdominal aorta
+
+4. Statement of Witnesses Examined:
+   - Witness #1: Principal Complainant / Auditor (affirms occurrence of crime).
+   - Witness #2: First Responding Officer / Technical Specialist (validates evidence log).
+
+5. Charge Sheet Recommendation:
+   Based on the corroborated evidence, the investigating agency recommends that charges be formally pressed against Dr. Arvind Swamy for the respective offenses.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

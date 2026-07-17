@@ -1,0 +1,37 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF BENGALURU URBAN, KARNATAKA
+
+Case ID: CASE-2026-1002
+Title: State of Karnataka v. Vikram Dev & Anr.
+Date of Judgment: 2026-02-15
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Vikram Dev, Akash Shetty under Section 392 (Robbery), Section 397 (Robbery or Dacoity, with Attempt to Cause Death or Grievous Hurt), Section 120B (Criminal Conspiracy).
+   Briefly, the case involves: On 2024-11-02, the two accused entered the 'Jewel Emporium' store in Indiranagar, Bengaluru, armed with locally-made firearms and iron rods. They held the manager hostage, fractured his collarbone, and escaped with 1.8 kilograms of gold ornaments valued at INR 1.2 Crores. The police caught them on 2024-11-15 after tracking a pawn broker transaction in Hosur.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * CCTV footage capturing facial features of the accused
+     * Recovered 1.2 kilograms of melted gold bars
+     * Fingerprints on the main counter
+     * Medical certificate confirming manager's fractured clavicle
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Convicted
+   - Sentence: 7 Years Rigorous Imprisonment and Fine of INR 50,000 each.
+   - Reasoning details: The prosecution proved beyond reasonable doubt through CCTV footage, eyewitness testimony, and recovery of stolen property that Vikram Dev and Akash Shetty conspired and executed the armed robbery.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

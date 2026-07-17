@@ -1,0 +1,36 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF PUNE, MAHARASHTRA
+
+Case ID: CASE-2026-1012
+Title: State of Maharashtra v. Anjali Deshmukh
+Date of Judgment: 2026-03-10
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Anjali Deshmukh under Section 66 (Computer Offences, IT Act), Section 43 (Damage to computer system, IT Act), Section 408 (Criminal Breach of Trust by Clerk, IPC).
+   Briefly, the case involves: Anjali Deshmukh, an ex-software engineer at 'Innovate Automotive Pune', was accused of stealing proprietary source code for electric vehicle battery management algorithms and transferring it to a competitor. The company alleged that she copied files to a personal flash drive on her final day. The defense demonstrated that the USB file transfer log was an automated antivirus file sync artifact rather than an active user transfer.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * System event logs from corporate workstation
+     * Antivirus scan reports showing path matches
+     * Seized personal USB drive (found empty of source code)
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Acquitted
+   - Sentence: None. USB and laptops ordered to be released.
+   - Reasoning details: The cyber forensic evidence was inconclusive. The prosecution failed to show that any source code files were physically present on the seized USB drive or that an actual user-triggered copy had succeeded, attributing the logs to automated software actions.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

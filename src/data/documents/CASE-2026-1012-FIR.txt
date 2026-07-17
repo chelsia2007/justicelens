@@ -1,0 +1,34 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+FIRST INFORMATION REPORT (FIR)
+(Under Section 154 of the Code of Criminal Procedure, 1973)
+
+1. District: Pune                 State: Maharashtra
+2. Station: Pune Town Police Station
+3. FIR Number: FIR-CASE-2026-1012-001             Date of Report: 2025-02-28
+4. Acts & Sections:
+   Section 66 (Computer Offences, IT Act)
+   Section 43 (Damage to computer system, IT Act)
+   Section 408 (Criminal Breach of Trust by Clerk, IPC)
+
+5. Complainant / Informant:
+   Official Representative of Maharashtra State / Complaining Entity
+
+6. Accused Person(s):
+   Anjali Deshmukh (Role/Status during FIR: acquitted)
+
+7. Brief Facts Narrated:
+   On or around 2025-02-28, a formal complaint was registered regarding an incident of "Corporate Espionage & IT Act Violation".
+   The informant reports that the accused acted in deep violation of the public code, causing significant damage and threat.
+   Initial investigation reveals the involvement of Anjali Deshmukh.
+
+8. Details of Occurrence:
+   Investigation summary: Anjali Deshmukh, an ex-software engineer at 'Innovate Automotive Pune', was accused of stealing proprietary source code for electric vehicle battery management algorithms and transferring it to a competitor. The company alleged that she copied files to a personal flash drive on her final day. The defense demonstrated that the USB file transfer log was an automated antivirus file sync artifact rather than an active user transfer.
+
+9. Action Taken:
+   FIR registered, investigation handed over to Senior Inspector of Crime Branch. Accused summoned / arrested as per procedure.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

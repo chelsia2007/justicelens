@@ -1,0 +1,31 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+POLICE INVESTIGATION AND FORENSIC AUDIT REPORT
+(For Submission to Hon'ble Magistrate)
+
+Case Reference: State of Karnataka v. Vikram Dev & Anr. (CASE-2026-1002)
+Investigating Officer: Senior Detective Inspector, Special Crimes Unit
+
+1. Introduction & Context:
+   This report summarizes the comprehensive investigation findings concerning the accused Vikram Dev, Akash Shetty charged under Section 392 (Robbery), Section 397 (Robbery or Dacoity, with Attempt to Cause Death or Grievous Hurt), Section 120B (Criminal Conspiracy).
+
+2. Summary of Findings:
+   On 2024-11-02, the two accused entered the 'Jewel Emporium' store in Indiranagar, Bengaluru, armed with locally-made firearms and iron rods. They held the manager hostage, fractured his collarbone, and escaped with 1.8 kilograms of gold ornaments valued at INR 1.2 Crores. The police caught them on 2024-11-15 after tracking a pawn broker transaction in Hosur.
+
+3. Physical and Digital Evidence Seized:
+      [Evidence #1] CCTV footage capturing facial features of the accused
+   [Evidence #2] Recovered 1.2 kilograms of melted gold bars
+   [Evidence #3] Fingerprints on the main counter
+   [Evidence #4] Medical certificate confirming manager's fractured clavicle
+
+4. Statement of Witnesses Examined:
+   - Witness #1: Principal Complainant / Auditor (affirms occurrence of crime).
+   - Witness #2: First Responding Officer / Technical Specialist (validates evidence log).
+
+5. Charge Sheet Recommendation:
+   Based on the corroborated evidence, the investigating agency recommends that charges be formally pressed against Vikram Dev and Akash Shetty for the respective offenses.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

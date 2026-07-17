@@ -1,0 +1,34 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+FIRST INFORMATION REPORT (FIR)
+(Under Section 154 of the Code of Criminal Procedure, 1973)
+
+1. District: New Delhi                 State: Delhi
+2. Station: New Delhi Town Police Station
+3. FIR Number: FIR-CASE-2026-1003-001             Date of Report: 2025-01-20
+4. Acts & Sections:
+   Section 66 (Computer-related Offences, Information Technology Act)
+   Section 66D (Cheating by Personation using Computer)
+   Section 384 (Extortion, IPC)
+
+5. Complainant / Informant:
+   Official Representative of Delhi State / Complaining Entity
+
+6. Accused Person(s):
+   Priya Sharma (Role/Status during FIR: acquitted)
+
+7. Brief Facts Narrated:
+   On or around 2025-01-20, a formal complaint was registered regarding an incident of "Cyber Hacking & Financial Extortion".
+   The informant reports that the accused acted in deep violation of the public code, causing significant damage and threat.
+   Initial investigation reveals the involvement of Priya Sharma.
+
+8. Details of Occurrence:
+   Investigation summary: Priya Sharma, a freelance cybersecurity consultant, was accused of hacking into the databases of Apex Medical Labs and holding patient diagnostics records for a ransom of 5 Bitcoins. The prosecution claimed that the ransomware ransom note originated from an IP address mapped to her residential broadband router in Vasant Kunj. However, the cyber cell failed to isolate malware signatures on her seized hardware.
+
+9. Action Taken:
+   FIR registered, investigation handed over to Senior Inspector of Crime Branch. Accused summoned / arrested as per procedure.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

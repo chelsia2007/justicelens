@@ -1,0 +1,34 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+COURT ORDER ON BAIL APPLICATION
+IN THE COURT OF SESSIONS, MUMBAI SOUTH, MAHARASHTRA
+
+Bail Petition Number: BP-CASE-2026-1001-99
+In the matter of:
+Rajesh K. Malhotra ... Petitioner/Accused
+Versus
+State of Maharashtra ... Respondent
+
+PRESIDING JUDGE: Hon'ble Justice S. K. Sen
+
+ORDER SUMMARY:
+Application Status: Denied
+Date of Decision: 2025-05-20
+
+REASONING & ARGUMENTS RECORDED:
+1. Arguments of the Petitioner (Defense):
+   The learned counsel for the petitioner argues that the accused has fully cooperated with the investigation, has deep roots in the community, and has zero prior criminal antecedents. There is no possibility of absconding or tampering.
+
+2. Arguments of the Respondent (Prosecutor):
+   The Special Public Prosecutor strongly objects to the grant of bail. The prosecutor highlights that:
+   - Reasoning: The Sessions Court Mumbai denied bail on grounds of gravity of offence, high risk of tampering with digital evidence, and potential flight risk given the accused's international connections.
+
+3. Ruling of the Court:
+   Having heard both sides and perused the case diary, the court rules that:
+   - Bail is hereby [DENIED].
+   - Conditions: Accused to remain in judicial custody.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

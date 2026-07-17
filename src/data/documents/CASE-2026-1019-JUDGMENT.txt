@@ -1,0 +1,36 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF MUMBAI SOUTH, MAHARASHTRA
+
+Case ID: CASE-2026-1019
+Title: State of Maharashtra v. Sunita Patil
+Date of Judgment: 2026-02-10
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Sunita Patil under Section 409 (Criminal Breach of Trust, IPC), Section 12A (SEBI Act, Insider Trading Violations).
+   Briefly, the case involves: Sunita Patil, a corporate communications manager at 'Aura Pharma Ltd.', was accused of leaking confidential Phase-III clinical trial results of a blockbuster drug to her brother-in-law before public release, enabling him to gain INR 1.5 Crores by trading Aura Pharma stock. The defense demonstrated that the brother-in-law's trades were pre-planned under a verified SEBI trade plan submitted six months prior.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * WhatsApp call record timestamps between Sunita and brother-in-law
+     * Stock trading ledger records of Aura Pharma
+     * Seized phone screenshots of clinical data files
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Acquitted
+   - Sentence: None. All bank accounts unfrozen.
+   - Reasoning details: The trades were proven to be executed under a legally binding, pre-registered SEBI trading plan that was set up six months prior. This completely negated the allegation of trades being triggered by insider knowledge shared by Sunita, creating a clear lack of criminal nexus.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

@@ -1,0 +1,6 @@
+{
+  "name": "JusticeLens AI",
+  "description": "An Explainable Agentic AI Explorer and RAG Dashboard for analyzing a fictional criminal justice dataset consisting of 20 detailed legal cases with associated court documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

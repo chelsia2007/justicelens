@@ -1,0 +1,37 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+JUDGMENT AND SENTENCING ORDER
+IN THE DISTRICT COURT OF PATNA, BIHAR
+
+Case ID: CASE-2026-1016
+Title: State of Bihar v. Pappu Mahto
+Date of Judgment: 2024-07-20
+
+PRESIDING JUDGE: Hon'ble Chief Sessions Judge
+
+1. BRIEF FACTS OF THE CASE:
+   The prosecution filed a case against the accused Pappu Mahto under Section 364A (Kidnapping for Ransom, IPC), Section 25 (Arms Act).
+   Briefly, the case involves: Pappu Mahto, a member of an organized crime syndicate, kidnapped a 12-year-old schoolboy from Patna and held him in a remote agricultural pump room, demanding a ransom of INR 50 Lakhs. The police tracked a ransom call to a telecom tower near Bihta and conducted a midnight rescue raid. Accused was caught at the spot guarding the gagged child with an unlicensed country pistol.
+
+2. EVALUATION OF EVIDENCE:
+   - CCTV and documentary trails presented by the prosecution were examined.
+   - The primary physical evidence includes:
+          * Child victim's magistrate-recorded statement (Section 164 CrPC)
+     * Recorded ransom calls with voice print matching spectrum
+     * Unlicensed country pistol and bullets recovered at rescue site
+     * Call metadata mapping accused's handset to ransom calls
+   - Defense arguments regarding lack of direct witness linkages were fully evaluated.
+
+3. FINDINGS & FINAL DECISION:
+   This court holds that:
+   - Accused Verdict: Convicted
+   - Sentence: Life Imprisonment with Rigorous Labor and fine of INR 50,000.
+   - Reasoning details: Kidnapping of children for ransom is an egregious violation. The arrest at the exact spot of child restraint, coupled with scientific voice print and phone tower logs, leaves zero room for doubt.
+
+4. ORDER:
+   Let the judgment and sentencing warrants be prepared accordingly.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]

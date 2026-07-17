@@ -1,0 +1,35 @@
+               OFFICIAL LEGAL DOCUMENT - JUSTICELENS RAG SYSTEM
+=========================================================================
+
+FIRST INFORMATION REPORT (FIR)
+(Under Section 154 of the Code of Criminal Procedure, 1973)
+
+1. District: Mumbai South                 State: Maharashtra
+2. Station: Mumbai South Town Police Station
+3. FIR Number: FIR-CASE-2026-1001-001             Date of Report: 2025-04-12
+4. Acts & Sections:
+   Section 409 (Criminal Breach of Trust by Public Servant/Banker/Agent)
+   Section 420 (Cheating)
+   Section 467 (Forgery of Valuable Security)
+   Section 471 (Using Forged Document as Genuine)
+
+5. Complainant / Informant:
+   Official Representative of Maharashtra State / Complaining Entity
+
+6. Accused Person(s):
+   Rajesh K. Malhotra (Role/Status during FIR: under trial)
+
+7. Brief Facts Narrated:
+   On or around 2025-04-12, a formal complaint was registered regarding an incident of "Corporate Embezzlement & Financial Fraud".
+   The informant reports that the accused acted in deep violation of the public code, causing significant damage and threat.
+   Initial investigation reveals the involvement of Rajesh K. Malhotra.
+
+8. Details of Occurrence:
+   Investigation summary: Accused Rajesh K. Malhotra, the former Chief Financial Officer of Zenith Tech Solutions Ltd., allegedly siphoned off INR 14.2 Crores. The fraud was uncovered through a forensic audit that revealed falsified vendor invoices and shell company transfers to accounts registered in Mauritius. Search and seizure at his Juhu residence yielded digital logs of ledger manipulations.
+
+9. Action Taken:
+   FIR registered, investigation handed over to Senior Inspector of Crime Branch. Accused summoned / arrested as per procedure.
+
+=========================================================================
+[END OF DOCUMENT - VERIFIED SECURE FOR RAG AUDIT]
+[GENERATED FICTIONAL RECORD FOR RESEARCH & TRAINING]
